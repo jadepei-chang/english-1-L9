@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L09 Fighting for or against Graffiti｜英文單字音檔</title>
+<style>
+body{margin:0;font-family:-apple-system,"Noto Sans TC",sans-serif;background:#fff7f9;color:#333}
+header{background:linear-gradient(135deg,#ffb7c5,#ffd9a0);padding:30px 20px;text-align:center}
+h1{margin:0 0 6px;font-size:1.5rem} header p{margin:0;color:#6b4a3a}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+h2{font-size:1.1rem;margin:28px 0 12px;padding-left:10px;border-left:5px solid #ff8fab}
+.card{background:#fff;border:1px solid #f3d9de;border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.word{font-size:1.15rem;font-weight:700;margin-bottom:8px}
+.num{display:inline-block;background:#ff8fab;color:#fff;border-radius:999px;min-width:2em;text-align:center;padding:0 .45em;margin-right:.5em;font-size:.85rem}
+audio{width:100%}
+</style>
+</head>
+<body>
+<header><h1>🌸 L09 Fighting for or against Graffiti</h1><p>英文單字音檔｜點播放，跟著唸三次</p></header>
+<main id="list"></main>
+<script>
+const groups=[["Words for Production", [["detailed", "01-detailed.mp3"], ["mess", "02-mess.mp3"], ["express", "03-express.mp3"], ["opinion", "04-opinion.mp3"], ["contrast", "05-contrast.mp3"], ["horror", "06-horror.mp3"], ["innocence", "07-innocence.mp3"], ["violence", "08-violence.mp3"], ["visual", "09-visual.mp3"], ["pollution", "10-pollution.mp3"], ["permission", "11-permission.mp3"], ["effort", "12-effort.mp3"], ["community", "13-community.mp3"], ["associate", "14-associate.mp3"], ["criminal", "15-criminal.mp3"], ["destructive", "16-destructive.mp3"]]], ["Idioms and Phrases", [["come in", "17-come-in.mp3"], ["stand for", "18-stand-for.mp3"], ["nothing but", "19-nothing-but.mp3"], ["get rid of", "20-get-rid-of.mp3"], ["when it comes to...", "21-when-it-comes-to.mp3"]]], ["Words for Recognition", [["graffiti", "22-graffiti.mp3"], ["spray-paint", "23-spray-paint.mp3"], ["scribble", "24-scribble.mp3"], ["sketch", "25-sketch.mp3"], ["outline", "26-outline.mp3"], ["Banksy", "27-Banksy.mp3"], ["tagging", "28-tagging.mp3"], ["Los Angeles", "29-Los-Angeles.mp3"], ["square", "30-square.mp3"]]]];
+let n=0,html="";
+for(const [title,words] of groups){
+  html+="<h2>"+title+"</h2>";
+  for(const [word,file] of words){
+    n++;
+    html+='<div class="card"><div class="word"><span class="num">'+String(n).padStart(2,"0")+'</span>'+word+'</div><audio controls preload="none" src="'+file+'"></audio></div>';
+  }
+}
+document.getElementById("list").innerHTML=html;
+</script>
+</body>
+</html>
